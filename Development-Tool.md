@@ -1,0 +1,4 @@
+-Java
+-Netbeans IDE
+-Github
+-Whatsapp (Means of communication)
