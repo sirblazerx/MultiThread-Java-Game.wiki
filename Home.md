@@ -1,1 +1,1 @@
-Welcome to the MultiThread-Java-Game wiki!
+Group/team formation, responsibility and contribution of each member
