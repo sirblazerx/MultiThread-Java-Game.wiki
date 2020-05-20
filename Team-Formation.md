@@ -25,6 +25,6 @@
     
 </table>
 
-<b>Project planning<b>
+
 
 
