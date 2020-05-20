@@ -1,2 +1,2 @@
 Week 9 
-- decided to use 
+- Uses Github to collab and share our opinion and resources
