@@ -27,4 +27,17 @@
 
 
 
+Leader - Saiful
+Responsibility
+-Program design (mainly in concurrent)
 
+Member 1 - Syek Rizzuan 
+Responsibility
+Program design (mainly in functionality)
+-Handling wiki and documentation
+-Transfer design to proper diagram
+
+Member 2 - Ridduwan
+Responsibility
+-Program design (mainly in functionality)
+-Transfer design to proper diagram
