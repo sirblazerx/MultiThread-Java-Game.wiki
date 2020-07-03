@@ -27,17 +27,17 @@
 
 
 
-Leader - Saiful
-Responsibility
--Program design (mainly in concurrent)
+<h3>Leader - Saiful</h3>
+<p>Responsibility<p>
+<p>-Program design (mainly in concurrent)<p>
 
-Member 1 - Syek Rizzuan 
-Responsibility
+<h3>Member 1 - Syek Rizzuan </h3>
+<p>Responsibility<p>
 Program design (mainly in functionality)
 -Handling wiki and documentation
 -Transfer design to proper diagram
 
-Member 2 - Ridduwan
-Responsibility
--Program design (mainly in functionality)
--Transfer design to proper diagram
+<h3>Member 2 - Ridduwan</h3>
+<p>Responsibility<p>
+<p>-Program design (mainly in functionality)<p>
+<p>-Transfer design to proper diagram<p>
