@@ -34,10 +34,11 @@
 <h3>Member 1 - Syek Rizzuan </h3>
 <p>Responsibility<p>
 Program design (mainly in functionality)
--Handling wiki and documentation
--Transfer design to proper diagram
+- Designing the data structure of the program
+- Transfer design to proper diagram
 
 <h3>Member 2 - Ridduwan</h3>
 <p>Responsibility<p>
 <p>-Program design (mainly in functionality)<p>
 <p>-Transfer design to proper diagram<p>
+-Handling wiki and documentation
